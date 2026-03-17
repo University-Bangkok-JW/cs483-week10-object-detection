@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['1 bahts', '10 bahts', '2 bahts', '5 bahts']
+
+roboflow:
+  workspace: me-ydiat
+  project: thai-coins-model
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/me-ydiat/thai-coins-model/dataset/4
